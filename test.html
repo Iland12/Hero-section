@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <style>
+      * {
+        /* color: aliceblue; */
+      }
+      :root {
+        --text: aliceblue;
+        --dark: rgb(12, 38, 27);
+        --nav-height: 5rem;
+      }
+      @media (max-width: 460px) {
+        :root {
+          --nav-height: 4rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-radial from-[#133a34] to-[#04161b] relative">
+      <nav
+        class="flex justify-between items-center text-[var(--text)] bg-transparent h-[var(--nav-height)] px-25 max-lg:px-15 max-md:px-10 max-sm:px-7 max-[23rem]:px-5"
+      >
+        <div class="z-10">
+          <h1
+            class="max-[23rem]:text-lg max-[460px]:text-xl text-2xl font-medium"
+          >
+            Zenpay
+          </h1>
+        </div>
+
+        <!--  -->
+        <div class="max-sm:hidden text-xs z-10">
+          <a href="#" class="px-4">About </a>
+          <a href="#" class="px-4">Products </a>
+          <a href="#" class="px-4">Resource </a>
+          <a href="#" class="px-4">Support </a>
+        </div>
+
+        <!--  -->
+        <!--  -->
+        <div
+          class="max-[23rem]:text-[10px] max-[23rem]:gap-3 max-[460px]:text-xs flex items-center gap-5 text-sm z-10"
+        >
+          <button>Sign In</button>
+          <button
+            class="bg-[var(--text)] text-[var(--dark)] font-medium px-3 py-1 max-[23rem]:py-[2px] max-[23rem]:px-2 max-[23rem]:rounded-sm rounded-lg"
+          >
+            Sign Up
+          </button>
+          <div class="max-sm:block hidden max-[460px]:text-sm">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+
+      <!--  -->
+      <div class="mt-13 max-lg:mt-10">
+        <div
+          class="max-[23rem]:px-8 max-[29rem]:px-15 max-sm:px-20 max-[29rem]:space-y-4 max-sm:space-y-5 space-y-7 w-full flex flex-col flex-shrink items-center"
+        >
+          <div
+            class="bg-[#37555F] flex items-center justify-center gap-1 rounded-sm border-[1px] border-[#4e8676d1] py-[2px] px-3"
+          >
+            <div
+              class="w-4 h-4 max-md:w-3 max-md:h-3 max-[29rem]:w-2 max-[29rem]:h-2"
+            >
+              <img src="star.png" alt="image" />
+            </div>
+            <h1
+              class="max-[22rem]:text-[7px] max-md:text-[10px] text-xs text-[var(--text)] z-10"
+            >
+              Trusted by Over 1 Million Users Worldwide
+            </h1>
+          </div>
+
+          <!--  -->
+          <!--  -->
+          <div class="text-center z-10">
+            <h1
+              class="max-[28rem]:text-2xl max-sm:text-3xl max-md:text-4xl max-lg:text-5xl text-6xl font-bold text-[var(--text)]"
+            >
+              Revolution Your <br />
+              <span
+                class="bg-gradient-to-r from-[#85A6FF] via-[#9EF1F6] to-[#AD9C7B] text-transparent bg-clip-text"
+                >Payments Experience</span
+              >
+            </h1>
+          </div>
+
+          <!--  -->
+          <!--  -->
+          <!--  -->
+          <div class="text-[var(--text)] text-center z-10">
+            <p
+              class="max-[24rem]:text-8px max-[29rem]:text-[10px] max-sm:text-xs max-md:text-sm"
+            >
+              Unlock seamless, secure, and instant financial transactions.
+              Manage, send, and recieve <br />
+              money effortlessly, with the ability to scale and integrate
+              multiple financial services.
+            </p>
+          </div>
+          <div
+            class="flex fle-col gap-2 max-sm:gap-3 items-center justify-center z-10"
+          >
+            <button
+              class="bg-[#70e2d6] text-[var(--dark)] text-xs max-[29rem]:text-[8px] max-sm:text-[10px] font-medium max-[29rem]:w-18 max-sm:w-20 max-md:w-23 max-[29rem]:h-5 max-sm:h-6 max-md:h-7 w-25 h-8 border-[1px] border-[#70e2d6] rounded-sm"
+            >
+              Start Now
+            </button>
+            <button
+              class="bg-transparent text-[var(--text)] text-xs max-[29rem]:text-[8px] max-sm:text-[10px] font-medium max-[29rem]:w-18 max-sm:w-20 max-md:w-23 max-[29rem]:h-5 max-sm:h-6 max-md:h-7 w-25 h-8 border-[1px] border-[#70e2d79c] rounded-sm"
+            >
+              Explore Zenly
+            </button>
+          </div>
+        </div>
+
+        <!--  -->
+        <!-- CARD -->
+        <!--  -->
+        <div
+          class="max-[29rem]:py-8 max-[23rem]:px-8 max-[29rem]:py-10 max-[29rem]:gap-3 max-sm:py-13 max-md:px-12 max-sm:flex-wrap flex justify-center gap-5 px-20 py-[81.5px] z-10"
+        >
+          <div
+            class="bg-[#25404789] max-md:flex-grow max-md:basis-80 border-[1px] border-[#44676356] max-lg:px-3 max-lg:py-3 px-7 py-6 rounded-lg space-y-3 text-[var(--text)]"
+          >
+            <i
+              class="fa-solid fa-shield max-[23rem]:text-xl text-2xl bg-gradient-to-b from-[#90D6EC] to-[#2A77C2] bg-clip-text text-transparent"
+            ></i>
+            <h1 class="font-bold text-xl max-lg:text-base">Secure Transfer</h1>
+            <p class="text-sm max-lg:text-xs">
+              Zenpay ensures your funds reach their destinatioin instantly, with
+              top-notch security.
+            </p>
+          </div>
+          <div
+            class="bg-[#25404789] max-md:flex-grow max-md:basis-80 border-[1px] border-[#44676356] max-lg:px-3 max-lg:py-3 px-7 py-6 rounded-lg space-y-3 text-[var(--text)]"
+          >
+            <i
+              class="fa-solid fa-bolt max-[23rem]:text-xl text-2xl bg-gradient-to-b from-[#90D6EC] to-[#2A77C2] bg-clip-text text-transparent"
+            ></i>
+            <h1 class="font-bold text-xl max-lg:text-base">
+              Seamless Integration
+            </h1>
+            <p class="text-sm max-lg:text-xs">
+              Enjoy a streamlined financial experience, from business
+              trnasaction to personal finace.
+            </p>
+          </div>
+          <div
+            class="bg-[#25404789] max-md:flex-grow max-md:basis-80 border-[1px] border-[#44676356] max-lg:px-3 max-lg:py-3 px-7 py-6 rounded-lg space-y-3 text-[var(--text)]"
+          >
+            <i
+              class="fa-solid fa-bullseye max-[23rem]:text-xl text-2xl bg-gradient-to-b from-[#90D6EC] to-[#2A77C2] bg-clip-text text-transparent"
+            ></i>
+            <h1 class="font-bold text-xl max-lg:text-base">
+              Multi-Currency Support
+            </h1>
+            <p class="text-sm max-lg:text-xs">
+              Effortless transact in multiple currencies, ZenPay simplifies
+              international payments.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Background -->
+      <div
+        id="background"
+        class="absolute top-0 w-full h-full grid gap-1 grid-cols-6 max-lg:grid-cols-5 max-sm:grid-cols-4 max-[29rem]:grid-cols-3 max-[23rem]:grid-cols-3"
+      ></div>
+    </header>
+
+    <script>
+      let background = document.querySelector("#background");
+      let boxNum;
+      if (window.innerWidth > 1024) {
+        boxNum = 24;
+      } else if (window.innerWidth <= 368) {
+        boxNum = 24;
+      } else if (window.innerWidth <= 464) {
+        boxNum = 18;
+      } else if (window.innerWidth <= 640) {
+        boxNum = 24;
+      } else if (window.innerWidth <= 1024) {
+        boxNum = 25;
+      }
+
+      for (let i = 0; i < boxNum; i++) {
+        background.innerHTML += `
+           <div class="bg-[#122f3756] rounded-3xl max-[29rem]:rounded-xl"></div>
+
+      `;
+      }
+    </script>
+  </body>
+</html>
